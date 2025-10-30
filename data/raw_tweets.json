@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "content": "Sample fallback tweet for #nifty50",
+        "username": "backup_user",
+        "timestamp": "2025-10-29T08:32:14.789688"
+    },
+    {
+        "id": 1,
+        "content": "Sample fallback tweet for #sensex",
+        "username": "backup_user",
+        "timestamp": "2025-10-29T08:32:14.903582"
+    },
+    {
+        "id": 1,
+        "content": "Sample fallback tweet for #intraday",
+        "username": "backup_user",
+        "timestamp": "2025-10-29T08:32:14.947157"
+    },
+    {
+        "id": 1,
+        "content": "Sample fallback tweet for #banknifty",
+        "username": "backup_user",
+        "timestamp": "2025-10-29T08:32:14.813404"
+    }
+]
